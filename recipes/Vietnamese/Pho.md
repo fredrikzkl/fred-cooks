@@ -1,5 +1,5 @@
 ---
-title: Pho Bo
+title: Pho 
 status: brewing
 tags: ["Suppe", "Gryte"]
 ingredients:
@@ -61,3 +61,7 @@ updated: 29.08.2026
 - Flatbiff (klassiske): 2/10. Ble veldig seigt fort, tror kanskje fordi jeg kuttet i feil retning
 - Indrefilet: 5/10
 - Mørbrad: Ikke testet
+
+## Kylling
+
+- 30-40 min småkoking var nok for å få kjøttet mørt
