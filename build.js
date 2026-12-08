@@ -110,9 +110,14 @@ function recipePage(recipe, depth) {
     <h1>${esc(title)}</h1>
     ${meta ? `<p class="meta">${meta}</p>` : ''}
     ${tags?.length ? `<ul class="tags">${tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" class="tab active" aria-selected="true">Ingredienser</button>
+      <button type="button" role="tab" class="tab" aria-selected="false">Fremgangsmåte</button>
+    </nav>
+    <div class="panels">
+    <div class="panel">
     ${ingredients?.length ? `
     <section>
-      <h2>Ingredienser</h2>
       ${groupIngredients(ingredients).map(g => `
         ${g.section ? `<h3 class="ing-section">${esc(g.section)}</h3>` : ''}
         <ul class="ingredients-list">
@@ -128,12 +133,36 @@ function recipePage(recipe, depth) {
         </ul>
       </details>
     </section>` : ''}
+    </div>
+    <div class="panel">
     <section class="instructions">
-      <h2>Fremgangsmåte</h2>
       ${bodyHtml}
     </section>
+    </div>
+    </div>
     ${recipe.updated ? `<p class="updated">Oppdatert ${esc(recipe.updated)}</p>` : ''}
   </main>
+  <script>
+    (function () {
+      var panels = document.querySelector('.panels');
+      var tabs = document.querySelectorAll('.tab');
+      function setActive(i) {
+        tabs.forEach(function (t, j) {
+          t.classList.toggle('active', i === j);
+          t.setAttribute('aria-selected', i === j);
+        });
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () {
+          panels.scrollTo({ left: i * panels.clientWidth, behavior: 'smooth' });
+          setActive(i);
+        });
+      });
+      panels.addEventListener('scroll', function () {
+        setActive(Math.round(panels.scrollLeft / panels.clientWidth));
+      }, { passive: true });
+    })();
+  </script>
 </body>
 </html>`;
 }
