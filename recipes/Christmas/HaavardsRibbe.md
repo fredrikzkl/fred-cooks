@@ -32,8 +32,8 @@ updated: 28.05.2026
 1. Skjær i svoren — tynnere kutt = sprøere svor.
 2. Stek på 90° i minimum 8 timer. Legg ribba på en rist, med en plate fylt med vann (og gjerne krydder for sausen) under. Form ribba som en kuppel slik at fettet får rent av.
 3. Ta ut ribba fra ovnen
-3. Varm ovnen til 250° (eller så varmt ovnen blir) på vanlig over-/undervarme. 
-4. Ta ribba tilbake inn og stek svoren sprø i 15–30 minutter. 
+4. Varm ovnen til 250° (eller så varmt ovnen blir) på vanlig over-/undervarme. 
+5. Ta ribba tilbake inn og stek svoren sprø i 15–30 minutter. 
 
 ## Jørgen:
 
